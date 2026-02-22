@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>8BFLIX</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h1 class="logo">8BFLIX</h1>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>8B Memories</h1>
+        <p>Relive our unforgettable moments before we say goodbye.</p>
+        <div class="buttons">
+            <button class="play-btn" onclick="openPlayer('videos/DUBAIRUN_FLIX.mp4')">▶ Play</button>
+            <button class="info-btn">More Info</button>
+        </div>
+    </div>
+</section>
+
+<!-- ROW -->
+<section class="row">
+    <h2>Dubai Run</h2>
+    <div class="row-posters">
+
+        <img src="thumbnails/dubairun.jpg"
+             onclick="openPlayer('videos/DUBAIRUN_FLIX.mp4')">
+
+    </div>
+</section>
+
+<!-- VIDEO MODAL -->
+<div class="video-modal" id="videoModal">
+    <span class="close" onclick="closePlayer()">×</span>
+    <video id="videoPlayer" controls autoplay></video>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
